@@ -54,7 +54,10 @@ Every feature is measured on a Pentium II 450 before release; anything costing m
 MENU > Files > Make a bug report, then open an issue with `BUGREP.TXT`. See [[Troubleshooting]].
 
 **What's the AWE32 Edition?**
-A separate private line of NUKED SB-EMU with an emulated EMU8000 (AWE32 / AWE64), kept in step with the main releases. See [[AWE32 and AWE64]].
+A separate line of NUKED SB-EMU ([NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE)) with an emulated EMU8000 (AWE32 / AWE64), kept in step with the main releases. See [[AWE32 and AWE64]].
 
 **Can the AWE32 and the SC-55 play at the same time?**
 Yes, that's the default (`/AWEMPU:1`): AWE32 music on 620h, General MIDI on 330h.
+
+**Where do I get the AWE32 ROM?**
+86Box's ROM set: [86Box/roms](https://github.com/86box/roms), file `sound/creative/awe32.raw`. Copy it into `C:\SC55\ROMS` as it is; no renaming needed. See [[AWE32 and AWE64]].
