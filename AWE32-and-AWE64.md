@@ -24,7 +24,7 @@ Games with an **"AWE32" music choice** (Duke Nukem 3D, Rise of the Triad, Doom /
 The 1 MB EMU8000 sample ROM is in **86Box's ROM set**: [86Box/roms](https://github.com/86box/roms), file `sound/creative/awe32.raw`.
 Copy it into `C:\SC55\ROMS` (or `FILES\ROMS` before SETUP) **as it is**: SBEMU takes a 1 MB (or 1 MB + 2 bytes) file with the EMU8000 ROM's
 signature inside, whatever its name, and lines up the AWE-DUMP layout that file uses by itself. `AWE32.RAW` is already a DOS 8.3 name, so no renaming.
-SBEMU's start line says which file it took (`AWE32 EMU8000 emulation at address 620, 512 KB RAM, ROM: ROMS\AWE32.RAW`), or "not found".
+SBEMU's start line says which file it took (`AWE32 EMU8000 emulation at address 620, 512 KB RAM, ROM: ROMS\awe32.raw`), or "not found".
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> The AWE switches
 
