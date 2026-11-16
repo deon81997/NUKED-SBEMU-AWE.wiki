@@ -34,6 +34,7 @@
 | Music slower in a game but fine in MIDPLAY | `SBDIAG START`, play, quit, `SBDIAG` - it ranks the reasons. Or let `GAMETEST` find each game's best settings |
 | Everything ~90-95% speed | check the "AC97 clock check" line; `CPUMHZ` (SpeedStep: AC power, BIOS max performance); try 48000 Hz |
 | Stutters / PC too slow | `TEST.BAT` under 1.5x = too slow. `TEST.BAT /NOFX` and `/VSCFX:0` if it helps; or a SoundFont (`/VSFVOICES:32`) |
+| AWE32 music silent, SBEMU says AWE ROM "not found" | put `awe32.raw` from [86Box/roms](https://github.com/86box/roms) (`sound/creative/awe32.raw`) into `C:\SC55\ROMS`, restart SC55; see [[AWE32 and AWE64]] |
 | Faint whistles at 11/22 kHz | `/VSCLPF:1` (default since beta.109) |
 | Stuck notes with a note limit | fixed long ago (beta.24): `/VSCVOICES` now releases the oldest note with a real Note Off |
 | Wrong notes on a real SC-55 through a USB cable | fixed in beta.122 (31250-baud pacing, MPU busy bit). Update; then `SC55 /MIDICAP:1` + `SBDIAG MIDICAP` for a report |
