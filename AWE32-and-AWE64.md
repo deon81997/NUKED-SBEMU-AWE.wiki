@@ -19,6 +19,13 @@ Games with an **"AWE32" music choice** (Duke Nukem 3D, Rise of the Triad, Doom /
 2. **SETTINGS > MIDI synth > "AWE32 / AWE64 wavetable (EMU8000)"**. The line under it, **"MPU-401 also plays"**, picks what plays General MIDI at 330: SC-55 (default), SoundFont, MT-32, CM-32L, USB MIDI device, or off (AWE32 only). Save. Or for one game: MENU > Games > SBEMU options `/AWE:620`.
 3. In the game's setup choose **AWE32** (Sound Blaster 16 for the effects), EMU port **620**. BLASTER gets `E620` and the SB type becomes 16.
 
+## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Get the AWE ROM!!
+
+The 1 MB EMU8000 sample ROM is in **86Box's ROM set**: [86Box/roms](https://github.com/86box/roms), file `sound/creative/awe32.raw`.
+Copy it into `C:\SC55\ROMS` (or `FILES\ROMS` before SETUP) **as it is**: SBEMU takes a 1 MB (or 1 MB + 2 bytes) file with the EMU8000 ROM's
+signature inside, whatever its name, and lines up the AWE-DUMP layout that file uses by itself. `AWE32.RAW` is already a DOS 8.3 name, so no renaming.
+SBEMU's start line says which file it took (`AWE32 EMU8000 emulation at address 620, 512 KB RAM, ROM: ROMS\AWE32.RAW`), or "not found".
+
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> The AWE switches
 
 | Option | Values | Default | What it does |
