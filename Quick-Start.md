@@ -29,6 +29,7 @@
   3. Optional, disc images:        CDINST       (CDINST D)
   4. Your SC-55 ROM dumps go in C:\SC55\ROMS (names don't matter, found by content).
      No ROMs? Use a SoundFont (see Synths).
+     AWE32: awe32.raw from 86Box's ROM set goes there too (see AWE32 and AWE64).
 ```
 
 SETUP and CDINST **only copy files**: they never touch CONFIG.SYS or AUTOEXEC.BAT and nothing starts by itself.
