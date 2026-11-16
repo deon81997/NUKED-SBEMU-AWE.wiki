@@ -82,6 +82,7 @@ In batch files use `:` instead of `,` inside a value (`SC55 /DBG:COM1:2`).
 | USB | `/USBMS` | 0, 1, 2 | 1 | USB mouse: 1 auto, 2 always, 0 off |
 | USB | `/USBDISK` | 0, 1 | 0 | USB sticks / card readers as DOS drive letters (experimental) |
 | Debug | `/DBG` | COM1 or COM2[,baud][,level]; 0 | 0 | serial debug link: level 1 events + errors + stats/s, 2 + per-frame port/DMA/IRQ, 3 + port capture on Ctrl+Alt+F10 |
+| Keyboard | `/KEYTRAP` | 0, 1 | 1 | hotkeys (Ctrl+Alt+F10/F11/F12) seen through a port 60h trap, so SBEMU never takes a key from the game; 0 = old way (SBEMU reads port 60h itself) |
 | One-off | `/SCL` | - | - | list sound cards |
 | One-off | `/SC` `/SCFM` `/SCMPU` | n | 0 | use card n of /SCL (all, FM only, MPU only) |
 | One-off | `/COML` | - | - | list COM ports |
