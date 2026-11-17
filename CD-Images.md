@@ -15,7 +15,7 @@ Run `CDINST` first ([[Quick Start]]). Put **.ISO / .CUE / .MDM** files with **8.
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> The CD images screen
 
-`C:\CDSET\GUI.BAT` (or `C:\MOUNT.BAT`, or MENU > CD-ROM > CD images): every .CUE, .ISO, .MDM and loose .BIN with size and label, and a panel showing tracks (blue = data, yellow = CD music), the INSTALL/SETUP on the disc and anything that needs fixing.
+`C:\CDSET\GUI.BAT` (`CDGUI.EXE`; or `C:\MOUNT.BAT`, or MENU > CD-ROM > CD images): every .CUE, .ISO, .MDM and loose .BIN with size and label, and a panel showing tracks (blue = data, yellow = CD music), the INSTALL/SETUP on the disc and anything that needs fixing.
 
 | Key | | Key | |
 |---|---|---|---|
@@ -38,7 +38,7 @@ A CUE made on Windows often names its BIN with a long name DOS can't see: **F** 
   C:\CDSET\CDDIAG              the five loading steps one by one
 ```
 
-A **.MDM** is a list of discs (multi-disc games; see `UCDD-DOC.TXT`).
+A **.MDM** is a list of discs (multi-disc games; see `UCDD-DOC.TXT`). Swap discs while the game runs with **Ctrl+Alt+PgDn** (next) / **Ctrl+Alt+PgUp** (previous); drive M: shows the new disc at once (since beta.117).
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Like a real disc (since beta.82)
 
