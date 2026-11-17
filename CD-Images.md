@@ -61,6 +61,6 @@ uCDD tells SBEMU what to play; SBEMU reads the audio sectors from the BIN, conve
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Your real CD-ROM drive
 
-Drivers in `C:\SC55\CDDRV` and `C:\GSCDROM`: XCDROM (IDE/ATAPI, `/UX` = UltraDMA off), VIDE-CDD (PIO), GSCDROM (LG). `C:\SC55\CDROM.BAT` finds the loaded driver and gives the drive a letter.
+Drivers in `C:\SC55\CDDRV` and `C:\GSCDROM`: XCDROM (IDE/ATAPI, `/UX` = UltraDMA off; add `/SM`, `/PM`, `/PS` or `/SS` to pick the unit if it finds no drive), VIDE-CDD (PIO), GSCDROM (LG). `C:\SC55\CDROM.BAT` finds the loaded driver and gives the drive a letter.
 The safe way is a private MS-DOS-mode shortcut (`C:\SC55\DOSMODE\CDROM-D810.TXT`). Or every boot: `BOOTCFG.BAT X|V|L` (backs up your boot files; `C:\RESET.BAT` puts them back exactly).
 Real drive + M: together need `LASTDRIVE=M` or higher; CDON.BAT sorts out MSCDEX and SHSUCDX for you.
