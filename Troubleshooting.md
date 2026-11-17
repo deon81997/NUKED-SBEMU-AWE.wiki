@@ -11,7 +11,9 @@
 </div>
 
 
-**First, always:** run SC55 once, then **MENU > Files > Make a bug report** (`BUGREP`). `C:\SC55\BUGREP.TXT` starts with a plain-words guess at the problem. Logs: `SBLOG.TXT` (what SBEMU printed), `SBDETAIL.TXT` (every start-up step; the last `[step]` line = where a hang happened), `SBTRACE.TXT` (flight recorder: last 64 events, every DSP / MPU command a program sent; NOT SUPPORTED marks commands SBEMU doesn't emulate).
+**First, always:** run SC55 once, then **MENU > Files > Make a bug report** (`BUGREP`). `C:\SC55\BUGREP.TXT` starts with a plain-words guess at the problem. Logs: `SBLOG.TXT` (what SBEMU printed), `SBDETAIL.TXT` (every start-up step; the last `[step]` line = where a hang happened), `SBTRACE.TXT` (flight recorder: last 64 events, every DSP / MPU command a program sent; NOT SUPPORTED marks commands SBEMU doesn't emulate). Send `BUGREP.TXT` with any issue (details: [[Tools]] > BUGREP).
+
+**Windows 98 DOS boxes / the "NUKED SB-EMU" MIDI device:** see the trouble table on [[Windows 98]]; logs are `C:\SC55\WIN98\SC55W.LOG` and `VERSIONS.TXT` (`SC55W.EXE /VER`), and DOS `BUGREP` copies both into `BUGREP.TXT`.
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> No sound / SBEMU won't start
 
