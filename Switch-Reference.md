@@ -63,7 +63,8 @@ In batch files use `:` instead of `,` inside a value (`SC55 /DBG:COM1:2`).
 | AWE32 | `/AWE` | 620, 640, 660, 680, 0 | 0 | EMU8000 at this port; SB type 16, E620 in BLASTER |
 | AWE32 | `/AWERAM` | 0-28672 | 512 | sample RAM in KB (AWE32 512, AWE64 Gold 4096) |
 | AWE32 | `/AWEROM` | file or folder | ROMS, then AWE | 1 MB EMU8000 ROM dump, or a folder searched by content |
-| AWE32 | `/AWEMPU` | 0, 1 | 1 | 1 = the MPU-401 keeps its synth next to the AWE32; 0 = AWE only |
+| AWE32 | `/AWEMPU` | 0, 1, GM, GS, MT32 | 1 | 1 = the MPU-401 keeps its synth next to the AWE32; GM/GS/MT32 = the MPU-401 plays on the EMU8000 with your SYNTHGM/GS/MT.SBK (beta.130-awe.6, replaces AWEUTIL /EM); 0 = AWE only |
+| AWE32 | `/AWEFX` | 0, 1 | 1 | the EMU8000's reverb and chorus (awe.4); 0 = dry |
 | CD | `/VCDA` | 0-400 | 0 (the launchers pass 100) | CD music from uCDD images, gain in % (0 = off) |
 | Card | `/CARDWD` | 0, 1, 2 | 2 | sound card interrupt watchdog (2 = auto: only on the ES1371) |
 | Video | `/VWC` | 0, 1 | 0 | write-combining for the VESA frame buffer while SBEMU is loaded (HIMEM or JEMM; not EMM386 / QEMM / Windows); **live** |
