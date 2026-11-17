@@ -21,7 +21,14 @@ No. Bring your own dumps; they go in `C:\SC55\ROMS` and are found by content.
 Sound Blaster + FM + USB: any Pentium with a supported PCI sound chip ([[Sound Cards]]). The SC-55: a Pentium Pro / II at the very least, realistically ~1 GHz+ (mk1). Run Settings > Automatic setup for the real answer.
 
 **Windows 98?**
-Plain DOS for SBEMU: "Restart in MS-DOS mode". `SETUP98.BAT` adds the Windows side (DOS boxes and a Windows MIDI device, `README98.TXT`).
+Plain DOS for SBEMU: "Restart in MS-DOS mode". `SETUP98.BAT` adds the Windows side (`README98.TXT`):
+- Sound Blaster (1.5 - 16), OPL3 and MPU-401 for DOS boxes (`SC55W.VXD`), and the AWE32 at 620h, played by the same synths
+- a **"NUKED SB-EMU" MIDI device** for Windows programs and a second one, the **AWE32 MIDI Synth** (see [[AWE32 and AWE64]])
+- a tray program with a settings window (Sound and MIDI, Joystick, Pad keys, AWE32); settings shared with DOS; MIDI output switch (synth / USB) from the tray, Settings or `SC55W /MOUT:SYNTH|USB|USB2|NEXT`
+- **joysticks**: any pad Windows knows plays DOS games in DOS boxes; *Set up...* adds a NUKED SB-EMU Game Port and Joystick for Windows games too
+- **pad keys** per game in DOS boxes, and an unofficial Xbox 360 pad driver for Windows 98 (English install steps)
+- about 0.25% CPU while idle on a Pentium II; `SC55W.EXE` picks its SSE2 build (`SC55WM`) or the Pentium II one (`SC55W2`) itself
+- command line: `C:\SC55\WIN98\SC55W.EXE` (start / status), `/SETTINGS`, `/EXIT`, `/VER`; `FILES\WIN98\SC55W.EXE /INSTALL` = SETUP98, `/UNINSTALL` removes it
 
 **Protected-mode or real-mode game - which launcher?**
 DOS/4GW-style games: `SC55.BAT`. Real-mode games: `SC55JEM.BAT` with JEMMEX loaded by CONFIG.SYS (or QEMM + `SC55QMM.BAT`). See [[Quick Start]].
