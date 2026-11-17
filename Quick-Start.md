@@ -44,7 +44,7 @@ Windows 98 users: run `SETUP98.BAT` too for the Windows side (DOS boxes and a Wi
 2. `C:\SC55\MENU` - the first start offers **Automatic setup**: it measures every ROM set on your CPU and picks the best one that stays under half the CPU.
 3. `C:\SC55\TEST.BAT` - boots the SC-55 from your ROMs and measures speed. You want **1.5x real time** or better.
 4. `C:\SC55\SC55.BAT` - starts SBEMU. Then `C:\SC55\MPUTEST.EXE` plays a test tune.
-5. In each game's setup pick **Sound Blaster 16** and **General MIDI / Sound Canvas** (or **MT-32**) (or **AWE32**, EMU port 620) with the values MENU shows top right: usually **220, IRQ 7, DMA 1/5, MPU 330**.
+5. In each game's setup pick **Sound Blaster Pro** (the default type 5; set *Type* = SB16 in SETTINGS for **Sound Blaster 16**) and **General MIDI / Sound Canvas** (or **MT-32**) (or **AWE32**, EMU port 620) with the values MENU shows top right: usually **220, IRQ 7, DMA 1 (16-bit 5 with SB16), MPU 330**.
 
 > <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ic-sparkle.gif" alt="*"> Everything above is also in MENU: Sound, Settings, Tests, Games, CD-ROM and Files.
 
