@@ -60,6 +60,8 @@ Not sure what's in your PC? Boot DOS and run `C:\SC55\SBEMU.EXE /SCL`: it lists 
 | `/FIXTC:0\|1` | fix the time constant to match 11 / 22 / 44 kHz |
 | `/R` | reset the sound card driver |
 
+Games see a Sound Blaster 1.x, 2.0, Pro, Pro 2 or 16 (8- and 16-bit DMA, high-speed modes, Creative ADPCM) on port 220 / 240, IRQ 5 / 7 / 9. If your sound chip already sits on the IRQ you picked, SBEMU takes a free one instead of giving up.
+
 The **AC'97 clock check** line at start says whether the codec's real clock was measured and corrected.
 Windows 98 switching the chip off on its way to MS-DOS mode (the D810) is handled: SBEMU asks the PCI BIOS for the IRQ again and switches the chip and its amplifier back on.
 
