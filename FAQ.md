@@ -40,7 +40,7 @@ You can't unload it: restart the PC.
 No. Only the optional `BOOTCFG.BAT` / `JEMMCFG.BAT` do, after a backup, and `C:\RESET.BAT` puts them back exactly.
 
 **Which settings should my game use?**
-Sound Blaster 16 (or Pro), port 220, IRQ 7, DMA 1 (16-bit 5), General MIDI / MPU-401 at 330 - or whatever MENU shows top right. AWE32 games: AWE32, EMU port 620.
+Sound Blaster Pro (the default type; Sound Blaster 16 once SETTINGS has Type = SB16), port 220, IRQ 7, DMA 1 (16-bit 5 with SB16), General MIDI / MPU-401 at 330 - or whatever MENU shows top right. AWE32 games: AWE32, EMU port 620.
 
 **MT-32 games?**
 `/VMT32:MT32` for that game (MENU > Games > SBEMU options) with your MT-32 dumps.
