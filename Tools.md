@@ -110,5 +110,7 @@ MENU > Files > Make a bug report, or `C:\SC55\BUGREP`. Writes `C:\SC55\BUGREP.TX
 | `CPUMHZ [/LOAD]` | the real CPU clock, live (SpeedStep in DOS!) |
 | `TIMETEST` | timer test |
 | `KMTEST` | keyboard / mouse test |
+| `PADCONV` | turns keyb2joypad.cpp (`C:\SC55\PADMAP`) into `PADMAP.TXT` by hand (SBEMU does it at its next start anyway) |
+| `SBEMU16` | SBEMU for 16-bit protected-mode games, with HDPMI16I (`SC55J16.BAT`) |
 | `USBDRV` | USB drive letters |
 | `DBGLOG.PY` | on a second PC: the serial debug link's log (`DBGLOG.TXT` has the cables) |
