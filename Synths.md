@@ -25,6 +25,7 @@ Pick it in **SETTINGS > MIDI synth** (saved for every launcher), per game in **M
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> SC-55
 
+- **SC-55** (mk1 v1.00 - v2.00), **SC-55mkII** (v1.01), **SC-55ST**, **SC-155 / SC-155mkII** and **CM-300** ROM sets work; the best one your CPU can handle is picked.
 - ROMs are recognised **by content**; names don't matter. SC-55 v1.21 and SC-55mkII sets are the common ones (`/VSCSET:mk1-v1.21`, `/VSCSET:mk2-v1.01`, `auto` = default; `SBEMU /?` lists the valid names).
 - `TEST.BAT` measures it on your PC (want **1.5x real time**). Since beta.69 it is about 20% faster, sample for sample the same sound.
 - Knobs: `/VSCGAIN` (0-1600, 100 = unity), `/VSCFX:0` (no reverb/chorus, dry and lighter), `/VSCVOICES:n` (note limit 4-24; saves only ~5%), `/VSCLPF` (low-pass before rate conversion, on), `/VSCAUTO` (sheds effects when the CPU can't keep up, on), `/VSCAHEAD:ms` (render-ahead, 50), `/VTIMER` (gives games back missed timer ticks, on).
@@ -50,6 +51,8 @@ Too slow? Use a SoundFont. Lowering the sample rate does **not** help the SC-55 
 
 Older Sierra / LucasArts / Origin games (1987-1993) were written for the MT-32. Put the MT-32 (or CM-32L / LAPC-I) dumps next to the SC-55 ones in `C:\SC55\ROMS`, then SETTINGS > MIDI synth > "MT-32 emulation" or "CM-32L emulation", or `/VMT32:MT32` for one game. In the game pick **Roland MT-32** (or LAPC-I / CM-32L), port 330.
 `AUTO` = MT-32 if its ROMs are there, else CM-32L. `/VSCGAIN` and `/VMIDIVOL` set its volume too. Its 20-character LCD shows in MIDPLAY and the Ctrl+Alt+F12 overlay.
+
+The MT-32 / CM-32L mode uses the same files as 86Box's ROM set, [86box/roms](https://github.com/86box/roms) (folders `sound/mt32`, `sound/mt32_new`, `sound/cm32l`, `sound/cm32ln`). Copy one folder's control + PCM pair into `C:\SC55\ROMS`; `MT32_CONTROL.ROM`, `MT32_PCM.ROM` and `CM32L_*.ROM` are found by content as they are. `mt32` and `mt32_new` share file names, so rename one to keep both. The SC-55 ROMs are **not** in that set.
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> USB MIDI (real synths!!)
 
