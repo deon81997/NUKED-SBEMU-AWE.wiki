@@ -113,4 +113,7 @@ MENU > Files > Make a bug report, or `C:\SC55\BUGREP`. Writes `C:\SC55\BUGREP.TX
 | `PADCONV` | turns keyb2joypad.cpp (`C:\SC55\PADMAP`) into `PADMAP.TXT` by hand (SBEMU does it at its next start anyway) |
 | `SBEMU16` | SBEMU for 16-bit protected-mode games, with HDPMI16I (`SC55J16.BAT`) |
 | `USBDRV` | USB drive letters |
+| `SC55RUN.BAT` | the launchers' common part (SC55, SC55JEM, SC55J16, SC55QMM, HYBRID call it); not run by hand |
+| `SC55OLD.BAT` | comparison test only: runs `SBEMU25.EXE`, the old SBEMU beta.25 kept on purpose |
+| `CDCHK.COM` | 13-byte helper the batch files use: is MSCDEX / SHSUCDX loaded? |
 | `DBGLOG.PY` | on a second PC: the serial debug link's log (`DBGLOG.TXT` has the cables) |
