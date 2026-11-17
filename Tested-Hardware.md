@@ -21,6 +21,12 @@
 | OS | Windows 98 SE + MS-DOS 7.1 |
 | Plays | the SC-55 live; USB via ICH6 UHCI |
 
+| Status on the D810 | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-green.gif" width="14" alt="*"> **Confirmed** | the SC-55 plays live in DOS; at 22050 Hz the SC-55 low-pass (`/VSCLPF:1`, default) stops the whistling high notes, and they come back with `/VSCLPF:0` (11/15) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | Duke 3D stuck right arrow (fixed beta.130, `/KEYTRAP`); USB MIDI hitches with an M-Audio Uno (beta.128 counters, `/DBG`); Windows 98 part beta.130-w98.8 (tray "MIDI to" with the Uno, pad idle, `/VER`); AWE32 in DOS and in Windows 98 DOS boxes, the AWE32 MIDI Synth and bank manager (awe.3-awe.7) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | 48 kHz output is garbled on the D810's AC'97 while 22 kHz is fine |
+
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> ASUS P5PE-VM tower (Windows 98 / DOS)
 
 | | |
@@ -34,6 +40,13 @@
 | Network | Marvell Yukon 88E8001 |
 
 Found here: the SATA Enhanced shared-IRQ freeze (beta.120), the Audigy watchdog freeze (beta.119), the Uno freeze (beta.114), wrong notes on the real SC-55 (beta.122).
+
+| Status on the P5PE-VM | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | the fixes above, two USB 2.0 hosts at once (beta.110), Audigy S/PDIF out (beta.126), MIDI output switch without a loud blast (beta.123 / 129), Windows 98 part beta.130-w98.8, the AWE32 items (awe.3-awe.7) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | a wired Xbox 360 pad on the NEC card is detected but JOYTEST shows no buttons |
+
+The full per-PC checklist ships in the zip as `NUKEDSB\HWTEST.TXT`.
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> ASRock AM2NF3-VSTA retro PC
 
