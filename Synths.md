@@ -19,7 +19,7 @@ Games send General MIDI to the emulated **MPU-401 at port 330** (`/P`). SBEMU pl
 | **SoundFont** (.sf2) | any GM .sf2 | light | `/VSF:file.sf2` |
 | **Roland MT-32 / CM-32L** (Munt) | your own MT-32 / CM-32L dumps | lighter than the SC-55 | `/VMT32:AUTO\|MT32\|CM32L` |
 | **USB MIDI device** | a class-compliant USB MIDI cable / keyboard | none | `/MUSB:1` or `/MOUT:USB` |
-| **AWE32 / AWE64** (EMU8000) | a 1 MB AWE ROM dump (or the game's own banks) | ~2-3% of a PII 400 | `/AWE:620`, see [[AWE32 and AWE64]] |
+| **AWE32 / AWE64** (EMU8000) | a 1 MB AWE ROM dump (or the game's own banks) | ~2-4% of a PII 450 (with reverb + chorus) | `/AWE:620`, see [[AWE32 and AWE64]] |
 
 Pick it in **SETTINGS > MIDI synth** (saved for every launcher), per game in **MENU > Games** (SBEMU options), or once with `SC55 /option`.
 
