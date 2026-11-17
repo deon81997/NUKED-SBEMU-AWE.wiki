@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-crate.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Quick Start ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
 
-<i>From zip to music in 5 minutes!!</i>
+<i>Installing in DOS: from zip to music in 5 minutes!!</i>
 
 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
 
@@ -36,7 +36,7 @@ SETUP and CDINST **only copy files**: they never touch CONFIG.SYS or AUTOEXEC.BA
 SETUP makes `C:\SC55` (SBEMU, menu, tools), `C:\HDPMI`, the CD-ROM drivers and the launchers; CDINST makes
 `C:\CDSET`, `C:\CDIMAGES` (with a small test disc) and `C:\MOUNT.BAT`.
 
-Windows 98 users: run `SETUP98.BAT` too for the Windows side (DOS boxes and a Windows MIDI device, see `README98.TXT`).
+Windows 98 users: run `SETUP98.BAT` too for the Windows side (DOS boxes and a Windows MIDI device), see [[Windows 98]].
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> First boot
 
