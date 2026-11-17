@@ -48,7 +48,7 @@ Right-click the icon next to the clock:
 | **MIDI to** <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> | where the MIDI music goes, switched **while a game plays** (since beta.130-w98.8): **Emulated synth** or any Windows MIDI output, e.g. a USB MIDI cable (M-Audio Uno) to a real SC-55. The new output first gets the song's state (reset, instruments, controllers, volume last, with the ~50 ms a real SC-55 needs after a reset): no stuck notes, no loud blast. Kept as `SC55W.INI MidiOut=` |
 | **Exit** | stops it (DOS boxes lose their sound, the MIDI device stops) |
 
-In a DOS game's setup pick **Sound Blaster 16** (or what you set), **220, IRQ 5 or 7, DMA 1, 16-bit DMA 5** (as Status and the BLASTER line show) and **General MIDI / Sound Canvas / MPU-401 at 330** (or MT-32 / AdLib).
+In a DOS game's setup pick the Sound Blaster type you set (**Sound Blaster Pro** by default, as in DOS; **Sound Blaster 16** with Type = SB16), **220, IRQ 5 or 7, DMA 1, 16-bit DMA 5 (SB16)** (as Status and the BLASTER line show) and **General MIDI / Sound Canvas / MPU-401 at 330** (or MT-32 / AdLib).
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Command line
 
@@ -81,7 +81,7 @@ Tabs **Sound and MIDI**, **Joystick**, **Pad keys**, **AWE32** (Ctrl+Tab = next)
 
 **Pad key filters** (since beta.130-w98.8, as DOS beta.125): no more keys typed by themselves from a drifting stick or a half-pressed trigger. A stick types its key past half its travel (`/JOYDZ`, 10% = half) and lets go below 3/4 of that, only after it was seen at rest once and past the line twice in a row; buttons count after two equal reads; triggers on past 63%, off below 38%.
 
-Windows-only options live in `C:\SC55\WIN98\SC55W.INI` `[SC55W]`: `BufferMs=80`, `BlockMs=10`, `BufferAuto=1`, `OutputSleep=1`, `CpuMax=60`, `StartDelay=15`, `Joystick=1`, `JoyBios=1`, `PadKeys=1`, `X360Prompt=1`, `TraceFile=0`, `RecordWav=`; `[Joystick]` and `[Pad]` hold the Joystick tab and button numbers.
+Windows-only options live in `C:\SC55\WIN98\SC55W.INI` `[SC55W]`: `BufferMs=80`, `BlockMs=10`, `BufferAuto=1`, `OutputSleep=1`, `CpuMax=60`, `StartDelay=15`, `Joystick=1`, `JoyBios=1`, `PadKeys=1`, `X360Prompt=1`, `TraceFile=0`, `RecordWav=`; `[Joystick]` (the Joystick tab writes it): `Port=201`, `Type=0` (0 standard, 1 CH, 2 FCS, 3 GrIP), `WindowsPort=0`, `NukedJoystick=1`, `NukedMode=0` (0 the pad, 1 the game port as DOS sees it), `DeadZone=10`. `[Pad]`: which Windows joystick button is which pad button, Xbox 360 driver order by default (`A=1 B=2 X=3 Y=4 LB=5 RB=6 Back=7 Start=8 LS=9 RS=10`, D-pad = POV hat, `Triggers=Z`, `RStickX=U`, `RStickY=R`).
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> MPU-401 intelligent mode
 
@@ -100,5 +100,5 @@ About as heavy as in DOS; Status shows it. If music slows or breaks up: 22050 or
 | "Cannot open the sound output" | the Windows sound driver is missing or busy: check Control Panel > Sounds |
 | No MIDI in a Windows program | SC55W.EXE must run (tray icon); pick "NUKED SB-EMU" (Control Panel > Multimedia > MIDI) |
 | Sound breaks up / comes in bursts | raise `BufferMs`, lower the sample rate; `BufferAuto=1` (default) handles full-screen games |
-| Windows froze while it started | the next start is skipped and tells you the step; start SC55W.EXE by hand and send `SC55W.LOG` |
+| Windows froze while it started | the next start is skipped and tells you the step (`SC55W.INI [State] Step=`); start SC55W.EXE by hand and send `SC55W.LOG` |
 | Which version is this? | `SC55W.EXE /VER`, `VERSIONS.TXT`; DOS `BUGREP` copies both logs into `BUGREP.TXT` (see [[Troubleshooting]]) |
