@@ -38,7 +38,7 @@ On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks i
   1. Unzip, copy NUKEDSB to the hard disk, run SETUP there (in DOS).
   2. Put your own SC-55 ROM dumps in C:\SC55\ROMS (or use a SoundFont).
   3. Restart in MS-DOS mode, run C:\SC55\MENU (Automatic setup), then C:\SC55\SC55.BAT.
-  4. In the game's setup: Sound Blaster 16 at 220 / IRQ 7 / DMA 1 / 5, General MIDI at 330.
+  4. In the game's setup: Sound Blaster Pro (default; SB16 = Type 6 in SETTINGS) at 220 / IRQ 7 / DMA 1, General MIDI at 330.
   5. Windows 98 too? Run SETUP98.BAT and restart Windows.
 ```
 
