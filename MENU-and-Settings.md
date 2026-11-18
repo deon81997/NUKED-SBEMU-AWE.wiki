@@ -50,9 +50,10 @@ F8 (or Settings > 3D menu): the same menu drawn in 3D by the CPU, no 3D card nee
 | **Volume** | master, sound effects, FM, MIDI, SC-55 gain, CD audio |
 | **Timing & advanced** | render-ahead, timer give-back, OPL on/off and core, output jack, sample-rate fix, protected / real mode, card choice, MIDI out COM port |
 | **Joystick** | USB pad, sticks, buttons, stick type, keys per game, dead zone, USB sticks |
+| **AWE32 options** (Enter on the MIDI synth line while it says AWE32, or MENU > Settings > AWE32 options; since beta.130-awe.8) | AWE32 on/off + port 620/640/660/680 (`/AWE`), sample RAM 512 KB AWE32 / 4 MB AWE64 Gold / 8 MB ... 28 MB / none (`/AWERAM`), AWE ROM: auto = found by content in ROMS then AWE, the page shows which file, or pick a file / folder (`/AWEROM`), reverb + chorus (`/AWEFX`), "MPU-401 also plays" (`/AWEMPU`). Red line: no ROM, or more sample RAM than free XMS |
 
-Keys: Up/Down choose, Left/Right change, Enter opens a list / sub-menu / file browser, **S or F2** save, **D** defaults, **T** automatic setup, Esc back. A red line warns about combinations too heavy for the CPU. The bottom shows the exact options that will be saved.
-`SETTINGS /PAGE:SC`, `/PAGE:SF`, `/PAGE:VOL`, `/PAGE:ADV`, `/PAGE:JOY` open a sub-menu directly.
+Keys: Up/Down choose, Left/Right change, Enter opens a list / sub-menu / file browser, **S or F2** save, **D** defaults, **T** automatic setup, Esc back. A red line warns about combinations too heavy for the CPU. The bottom shows the exact options that will be saved: only what differs from SBEMU's defaults, and options SETTINGS has no field for (typed by hand, Windows 98 Settings' own) stay as they were.
+`SETTINGS /PAGE:SC`, `/PAGE:SF`, `/PAGE:VOL`, `/PAGE:ADV`, `/PAGE:JOY`, `/PAGE:AWE` open a sub-menu directly.
 
 **Defaults:** port 220, IRQ 7, DMA 1, 16-bit DMA 5, type 5 (SB Pro), MPU 330, ROM set auto, 22050 Hz, fast FM, render-ahead 50 ms, timer give-back on.
 
