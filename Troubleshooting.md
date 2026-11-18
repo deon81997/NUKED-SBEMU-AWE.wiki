@@ -54,7 +54,7 @@
 | PC hangs when a CD track starts | SETTINGS > CD audio volume Off; since beta.58 the BIN is read outside the card interrupt |
 | Looking at an empty M: freezes | fixed beta.92 (now "not ready") |
 | MENU / MIDPLAY crashes | send `CRASH.TXT` (C:\SC55 / next to MIDPLAY.EXE) |
-| Freezes you can't explain | watch SBEMU live: null-modem to a second PC, `python DBGLOG.PY COM3` there, `SC55 /DBG:COM1` here; the last line is the last thing that happened (`DBGLOG.TXT`) |
+| Freezes you can't explain | watch SBEMU live: null-modem to a second PC, `python DBGLOG.PY COM3` there, `SC55 /DBG:COM1` here (Windows 98: `SC55W /DBG:COM1`); the last line is the last thing that happened (`DBGLOG.TXT`) |
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> USB, keys and mouse
 
