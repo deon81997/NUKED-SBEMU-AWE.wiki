@@ -16,7 +16,7 @@ Games with an **"AWE32" music choice** (Duke Nukem 3D, Rise of the Triad, Doom /
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Turn it on!!
 
 1. Copy a dump of the AWE32's **1 MB sound ROM** into `C:\SC55\ROMS` (or `C:\SC55\AWE`). Found by content; the name doesn't matter. Not included, like the SC-55 ROMs. Without it the ROM instruments are silent; games that load their own samples (SBK banks) still play.
-2. **SETTINGS > MIDI synth > "AWE32 / AWE64 wavetable (EMU8000)"**. The line under it, **"MPU-401 also plays"**, picks what plays General MIDI at 330: SC-55 (default), SoundFont, MT-32, CM-32L, USB MIDI device, or off (AWE32 only). Save. Or for one game: MENU > Games > SBEMU options `/AWE:620`.
+2. **SETTINGS > MIDI synth > "AWE32 / AWE64 wavetable (EMU8000)"**. The line under it, **"MPU-401 also plays"**, picks what plays General MIDI at 330: SC-55 (default), SoundFont, MT-32, CM-32L, USB MIDI device, or off (AWE32 only). **Enter** on the AWE32 line opens **AWE32 options** (also MENU > Settings > AWE32 options, `SETTINGS /PAGE:AWE`, since beta.130-awe.8): on/off + port, sample RAM (512 KB AWE32, 4 MB AWE64 Gold, up to 28 MB), the AWE ROM (auto shows the file it found by content; or pick a file / folder), reverb + chorus and "MPU-401 also plays". A red line says when the ROM is missing or the sample RAM is more than the free memory. Save. Or for one game: MENU > Games > SBEMU options `/AWE:620`.
 3. In the game's setup choose **AWE32** (Sound Blaster 16 for the effects), EMU port **620**. BLASTER gets `E620` and the SB type becomes 16.
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Get the AWE ROM!!
