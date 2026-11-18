@@ -1,17 +1,14 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU AWE32 Edition">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/vox-part-gamepad.gif" alt="*"> <b><big>~ USB in DOS ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/vox-part-gamepad.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ USB in DOS ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Pads, keyboards, mice and sticks. In DOS. Really!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Pads, keyboards, mice and sticks. In DOS. Really</i>
 
 </div>
 
-
-Every SBEMU start takes the USB ports over and sets up what's plugged in. Hot-plug any time (picked up within a second). With nothing plugged in it costs no time.
+DOS was finished long before USB took over, so normally a USB pad does nothing in a DOS game. SBEMU fixes that: every
+time it starts, it takes over the USB ports and sets up whatever is plugged in. You can plug things in and out
+whenever you like (it notices within a second), and with nothing plugged in it costs no time at all.
 
 ```text
   Joystick (Port 201): enabled
@@ -19,56 +16,85 @@ Every SBEMU start takes the USB ports over and sets up what's plugged in. Hot-pl
          found: pad 1 keyboard mouse.
 ```
 
-While SBEMU owns USB, the BIOS's own USB keyboard / mouse support stops until the next restart; SBEMU's takes over. Don't mix it with USBDDOS or another DOS USB driver. Not under Windows 98 (Windows has its own driver).
-To leave USB to the BIOS: MENU > Settings > Joystick: USB pad = Off (or `/USB:0`).
+While SBEMU owns USB, the BIOS's own USB keyboard and mouse support stops until the next restart, and SBEMU's takes
+over. Don't mix it with USBDDOS or another DOS USB driver. It doesn't run under Windows 98 (Windows has its own
+driver). To leave USB to the BIOS: MENU > Settings > Joystick: USB pad = Off (or `/USB:0`).
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Pads -> gameport joystick
+## Pads as the gameport joystick
 
-DOS games know the analog joystick at **port 201h**; SBEMU answers there with your USB pads.
+DOS games know the old analog joystick at **port 201h**. SBEMU answers there with your USB pads.
 
-- **Up to two pads**: pad 1 = joystick A, pad 2 = joystick B (ring lit "player 1" / "player 2").
-- Works with: wired **Xbox 360** pads and same-protocol pads (Hori, Mad Catz, Logitech ChillStream, Saitek...); wired **Xbox One / Series** pads (emulator-tested); ordinary **HID** pads and joysticks (generic PC pads, PS4 pad on the cable, Logitech DirectInput, retro USB pads). The 360 wireless receiver may work (not tested). Not: PS3 pads, Xbox One wireless adapter.
-- **Stick type** (`/JOYMODE`): 0 standard, 1 CH Flightstick Pro (D-pad = hat), 2 Thrustmaster FCS (hat on axis 4), 3 Gravis GamePad Pro digital (GrIP, every button, 2 pads), 4 none (a real gameport stays usable).
-- Mapping: `/JOYAX` axes (default `LX,LY,RX,RY`; `TR` = RT minus LT; `~` inverts), `/JOYBT` buttons (default `A,B,X,Y`), `/JOYDZ` dead zone (10%), `/JOYBIOS` INT 15h joystick calls (on).
-- Test: MENU > Tests > Joystick test (`JOYTEST`): about 24 = left/up, 575 = centre, 1124 = right/down (us). Then calibrate in each game as usual.
+- **Up to two pads**: pad 1 is joystick A, pad 2 is joystick B (the ring lights up "player 1" / "player 2").
+- **Works with** wired **Xbox 360** pads and pads that speak the same protocol (Hori, Mad Catz, Logitech ChillStream,
+  Saitek...), wired **Xbox One / Series** pads (tested in the emulator), and ordinary **HID** pads and joysticks
+  (generic PC pads, a PS4 pad on its cable, Logitech DirectInput pads, retro USB pads). The 360 wireless receiver may
+  work but hasn't been tested. PS3 pads and the Xbox One wireless adapter don't work.
+- **Stick type** (`/JOYMODE`): 0 standard, 1 CH Flightstick Pro (D-pad = hat), 2 Thrustmaster FCS (hat on axis 4),
+  3 Gravis GamePad Pro digital (GrIP: every button, two pads), 4 none (so a real gameport stays usable).
+- **Mapping**: `/JOYAX` for the axes (default `LX,LY,RX,RY`; `TR` = RT minus LT; `~` inverts one), `/JOYBT` for the
+  buttons (default `A,B,X,Y`), `/JOYDZ` for the dead zone (10%) and `/JOYBIOS` for the INT 15h joystick calls (on).
+- **Testing**: MENU > Tests > Joystick test (`JOYTEST`) should read about 24 for left/up, 575 for centre and 1124 for
+  right/down (in microseconds). Then calibrate in each game as usual.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Pad buttons as keys, a layout per game
+## Pad buttons as keys, with a layout per game
 
-`/PADKEYS:1` (default): when a program starts SBEMU recognises it by name and size (or its data files) and gives the pad **that game's keys** - e.g. Commander Keen 4: A = Ctrl (jump), B = Space, X = Alt (pogo), Y = Enter.
+Lots of DOS games only know the keyboard. With `/PADKEYS:1` (the default), SBEMU recognises each program as it starts,
+by its name and size (or its data files), and gives the pad **that game's keys**. In Commander Keen 4, for example, A is
+Ctrl (jump), B is Space, X is Alt (pogo) and Y is Enter.
 
-- Layouts for 3500+ games: download `keyb2joypad.cpp` as `DOWNLOADS.TXT` says (the Keyb2Joypad project from DOSBox Pure; not shipped) into `C:\SC55\PADMAP`. The next SBEMU start builds `PADMAP.TXT` and `PADMAP.BIN`.
-- No layout ("Default"): joystick as set, D-pad = arrows, Start = Enter, Back = Esc (`/JOYKEY` default `ST:1C,BK:01`).
-- Your own: `C:\SC55\PADUSER.TXT`, same format, e.g. `[Default]` / `Y=F1`.
-- Which one did it pick? `SBEMU /PADLOG` (SBEMU loaded) or `USBTEST /PAD:C:\GAMES\KEEN4\KEEN4E.EXE` (without SBEMU).
-- Since beta.125: **no random key presses** (sticks type past half travel only after being seen centred, two polls must agree; triggers press past 160, let go below 96). `SBDIAG KEYS` shows every key SBEMU typed and why; `SBDIAG SOAK 30` must say PASS.
+- **Layouts for 3500+ games** come from the Keyb2Joypad project (from DOSBox Pure). They're not shipped: download
+  `keyb2joypad.cpp` as `DOWNLOADS.TXT` explains, into `C:\SC55\PADMAP`. The next SBEMU start turns it into
+  `PADMAP.TXT` and `PADMAP.BIN`.
+- **No layout for a game** ("Default"): the joystick works as set, the D-pad is the arrow keys, Start is Enter and Back
+  is Esc (`/JOYKEY` default `ST:1C,BK:01`).
+- **Your own layouts** go in `C:\SC55\PADUSER.TXT`, in the same format, for example `[Default]` / `Y=F1`.
+- **Which layout did it pick?** `SBEMU /PADLOG` (with SBEMU loaded), or `USBTEST /PAD:C:\GAMES\KEEN4\KEEN4E.EXE`
+  (without it).
+- **No more random key presses** (since beta.125): a stick only types once it's past half its travel and after it was
+  seen centred; two polls must agree; triggers press past 160 and let go below 96. `SBDIAG KEYS` shows every key SBEMU
+  typed and why, and `SBDIAG SOAK 30` must say PASS.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> USB keyboard and mouse
+## USB keyboard and mouse
 
-- **Keyboard** (`/USBKB:1`, on): typed through the PC's 8042 keyboard controller, so DOS and games see a PS/2 keyboard (repeat, lock LEDs). Needs a PC with a real keyboard controller.
-- **Mouse** (`/USBMS`, 1 = auto, 2 = always, 0 = off): load a DOS mouse driver (CTMOUSE is in the zip) **after** SBEMU. With SC55.BAT it goes through the BIOS mouse services next to the touchpad (both move the pointer, no wheel). With SC55JEM / SC55QMM SBEMU answers the driver's PS/2 commands itself (wheel works).
-- Test: MENU > Tests > Keyboard / mouse test (`KMTEST`).
+- **Keyboard** (`/USBKB:1`, on): typed through the PC's 8042 keyboard controller, so DOS and games see a normal PS/2
+  keyboard, with key repeat and lock lights. This needs a PC with a real keyboard controller.
+- **Mouse** (`/USBMS`: 1 = auto, 2 = always, 0 = off): load a DOS mouse driver (CTMOUSE is in the zip) **after** SBEMU.
+  With SC55.BAT it goes through the BIOS mouse services next to the touchpad (both move the pointer, but there's no
+  wheel). With SC55JEM / SC55QMM, SBEMU answers the driver's PS/2 commands itself, and the wheel works.
+- **Testing**: MENU > Tests > Keyboard / mouse test (`KMTEST`).
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> USB sticks as drive letters
+## USB sticks as drive letters
 
-`/USBDISK:1` (off by default, experimental, needs `/JOY:1`), or MENU > Settings > Joystick > USB sticks, then restart.
+Turn this on with `/USBDISK:1` (it's off by default and experimental, and needs `/JOY:1`), or MENU > Settings >
+Joystick > USB sticks, then restart.
 
-- Sticks and card readers get the next free letters (put `LASTDRIVE=Z` in CONFIG.SYS). **FAT12/16** everywhere, **FAT32** on MS-DOS 7.1 / FreeDOS, read and write. exFAT and NTFS: read-only letters.
-- Two more letters wait for sticks plugged in later (an empty one answers like an empty floppy: plug in, then R).
-- USB 2.0 ports run them at USB 2.0 speed; USB 3 (xHCI) ports too, at USB 2.0 speed. NEC uPD720101 cards: USB 2.0 sticks only.
-- MENU > CD-ROM > USB drives (`USBDRV`) lists every letter; CD images on a USB letter mount from MENU > CD-ROM.
+- Sticks and card readers get the next free drive letters (put `LASTDRIVE=Z` in CONFIG.SYS). **FAT12/16** works
+  everywhere and **FAT32** on MS-DOS 7.1 / FreeDOS, for reading and writing. exFAT and NTFS sticks get read-only
+  letters.
+- Two extra letters wait for sticks you plug in later. An empty one answers like an empty floppy drive: plug the stick
+  in, then press R.
+- USB 2.0 ports run them at USB 2.0 speed, and so do USB 3 (xHCI) ports. On NEC uPD720101 cards only USB 2.0 sticks
+  work.
+- MENU > CD-ROM > USB drives (`USBDRV`) lists every letter, and CD images on a USB stick can be mounted from MENU >
+  CD-ROM.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Controllers
+## Controllers
 
 | Kind | Chips |
 |---|---|
-| **UHCI** | Intel ICH - ICH10 (the D810's ICH6), VIA |
+| **UHCI** | Intel ICH to ICH10 (the D810's ICH6), VIA |
 | **OHCI** | NEC uPD720100 / uPD720101 USB 2.0 PCI cards, SiS, ALi, nVidia, AMD |
-| **EHCI** (USB 2.0) | ports handed to UHCI / OHCI companions; without companions (Intel 5-series+) driven directly |
-| **xHCI** (USB 3) | Intel 7-series+, NEC/Renesas uPD720200/201/202, ASMedia, VIA, Fresco, AMD (its USB 2 ports) |
+| **EHCI** (USB 2.0) | its ports are handed to the UHCI / OHCI companions; without companions (Intel 5-series and later) it's driven directly |
+| **xHCI** (USB 3) | Intel 7-series and later, NEC/Renesas uPD720200/201/202, ASMedia, VIA, Fresco, AMD (their USB 2 ports) |
 
-Hubs up to four deep are fine. **Not supported:** CardBus cards, Renesas uPD720201/202 without their firmware ROM.
-A controller that misbehaves: `/USBSKIP:1033:00E0` (PCI vendor:device) or `/USBSKIP:01:05.2` (bus:device.function), several joined with `+`. IDs are in `SBDETAIL.TXT` ("USB live:" lines). A controller that doesn't answer in time is skipped by itself.
+Hubs up to four levels deep are fine. **Not supported:** CardBus cards, and Renesas uPD720201/202 chips without their
+firmware ROM.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Pad not found?
+If a controller misbehaves, skip it with `/USBSKIP:1033:00E0` (PCI vendor:device) or `/USBSKIP:01:05.2`
+(bus:device.function); join several with `+`. The IDs are in `SBDETAIL.TXT` (the "USB live:" lines). A controller
+that doesn't answer in time is skipped automatically.
 
-Restart without SBEMU and run `USBTEST USBTEST.TXT` (MENU > Tests > USB pad finder): it shows every controller, every step and the pad live. Send USBTEST.TXT with a bug report. USBTEST won't start while SBEMU is loaded.
+## Pad not found?
+
+Restart without SBEMU and run `USBTEST USBTEST.TXT` (MENU > Tests > USB pad finder). It shows every controller, every
+step and the pad live. Send USBTEST.TXT with your bug report. (USBTEST won't start while SBEMU is loaded.)
