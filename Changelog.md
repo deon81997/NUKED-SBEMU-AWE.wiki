@@ -19,6 +19,9 @@ Each AWE release is a main-line release (the number before `-awe`) plus the AWE3
 
 | Release | Date | What's new |
 |---|---|---|
+| [beta.130-awe.10](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.10-usb) | 2026-11-17 | The Windows 98 debug link costs nothing, even when it is on - EMU8000 ports too!! |
+| [beta.130-awe.9](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.9-usb) | 2026-11-17 | Watch Windows 98 and the AWE32 live over a serial cable!! |
+| [beta.130-awe.8](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.8-usb) | 2026-11-17 | Every AWE32 setting in SETTINGS!! |
 | [beta.130-awe.7](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.7-usb) | 2026-11-16 | Your own SoundFonts on the AWE32 MIDI Synth!! |
 | [beta.130-awe.6](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.6-usb) | 2026-11-16 | General MIDI on the AWE32 in DOS!! |
 | [beta.130-awe.5](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.5-usb) | 2026-11-16 | The AWE32 MIDI Synth comes to Windows 98!! |
