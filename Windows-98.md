@@ -59,12 +59,13 @@ In a DOS game's setup pick the Sound Blaster type you set (**Sound Blaster Pro**
 | `SC55W.EXE /EXIT` | stop it |
 | `SC55W.EXE /MOUT:SYNTH` / `USB` / `USB2` / `NEXT` / `2` / `"device name"` <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> | the **MIDI to** switch, also while SC55W runs. `USB` = the first Windows MIDI output whose name says USB (or the first one); `NEXT` = the next in the menu. `SBOPTS.TXT /MUSB:1` makes USB the start choice when `MidiOut=` is not set |
 | `SC55W.EXE /VER` <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> | shows the version of every Windows 98 file; `C:\SC55\WIN98\VERSIONS.TXT` lists them (SC55W*.EXE, SC55W.VXD, SC55MIDI.DRV and its WINDOWS\SYSTEM copy, NUKEDJOY.VXD). Since beta.130-w98.8; older files say "no version tag" |
+| `SC55W.EXE /DBG:COM1[:level][:baud]` / `/DBG:0` / `/DBG:DUMP` <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> | serial debug link (as DOS `SC55 /DBG`, or Settings > Debug): `SC55W.VXD` writes COM1 itself, so the last lines reach `DBGLOG.PY` on a second PC even when Windows hangs; levels 1-3, `DUMP` sends the level-3 port capture; AWE32 edition: EMU8000 ports (`awe=` in the S line, captured at level 3), which DOS box has the chip, keys held / sample RAM, bank loads; costs nothing even when on since awe.10 |
 | `SC55W.EXE /INSTALL` / `/UNINSTALL` | Setup / uninstall |
 | `SC55W.EXE /AWE:620` | the AWE32 in DOS boxes (or Settings > AWE32), see [[AWE32 and AWE64]] |
 
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Settings
 
-Tabs **Sound and MIDI**, **Joystick**, **Pad keys**, **AWE32** (Ctrl+Tab = next). "Sound and MIDI" has the same options as DOS SETTINGS / SBSET and writes the same `SBOPTS.TXT` ([[Switch Reference]]); the line at the bottom shows exactly what is saved. Changes apply at once, DOS boxes too.
+Tabs **Sound and MIDI**, **Joystick**, **Pad keys**, **AWE32**, **Debug** (serial debug link, since beta.130-w98.9; `SC55W.INI [Debug] Link=`) (Ctrl+Tab = next). "Sound and MIDI" has the same options as DOS SETTINGS / SBSET and writes the same `SBOPTS.TXT` ([[Switch Reference]]); the line at the bottom shows exactly what is saved. Changes apply at once, DOS boxes too.
 
 | Group | Options (SBEMU switch) |
 |---|---|
