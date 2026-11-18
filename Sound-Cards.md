@@ -1,21 +1,17 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU AWE32 Edition">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/vox-part-soundcard.gif" alt="*"> <b><big>~ Sound Cards ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/vox-part-soundcard.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Sound Cards ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Sound comes out of the PCI chip already in your PC!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Sound comes out of the PCI chip already in your PC</i>
 
 </div>
 
-
-SBEMU has a driver for every chip below. <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ok.gif" width="20" alt="*"> = tested and working, <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> = ported from Linux, works for some people.
+You don't need a period sound card: SBEMU drives the PCI or onboard chip your PC already has, and turns it into the
+Sound Blaster your games expect. It has a driver for every chip below. <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ok.gif" width="20" alt="*"> = tested and working, <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> = ported from Linux, works for some people.
 Not sure what's in your PC? Boot DOS and run `C:\SC55\SBEMU.EXE /SCL`: it lists the cards it sees.
 **PCI only**: ISA cards are not driven (SBEMU *is* the ISA card for your games).
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Onboard audio
+## Onboard audio
 
 | Family | Chips | |
 |---|---|:---:|
@@ -30,7 +26,7 @@ Not sure what's in your PC? Boot DOS and run `C:\SC55\SBEMU.EXE /SCL`: it lists 
 | **HDMI audio** | Intel Haswell / Broadwell HDMI, ATI/AMD Radeon HDMI | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> |
 | **Geode** | National CS5535, AMD CS5536 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> |
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Sound cards
+## Sound cards
 
 | Family | Cards / chips | |
 |---|---|:---:|
@@ -49,7 +45,7 @@ Not sure what's in your PC? Boot DOS and run `C:\SC55\SBEMU.EXE /SCL`: it lists 
 | **Trident / SiS** | 4DWave DX / NX, SiS 7018 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> |
 | **Cirrus Logic** | CS4281 | <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="20" alt="*"> |
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Picking the card and the jack
+## Picking the card and the jack
 
 | Option | What it does |
 |---|---|
@@ -65,7 +61,7 @@ Games see a Sound Blaster 1.x, 2.0, Pro, Pro 2 or 16 (8- and 16-bit DMA, high-sp
 The **AC'97 clock check** line at start says whether the codec's real clock was measured and corrected.
 Windows 98 switching the chip off on its way to MS-DOS mode (the D810) is handled: SBEMU asks the PCI BIOS for the IRQ again and switches the chip and its amplifier back on.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> S/PDIF (Audigy digital out) <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
+## S/PDIF (Audigy digital out) <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
 
 Audigy 1 / 2 / 2 ZS / 4 PRO share the rear 3.5 mm **"Digital Out / Center-Sub"** jack. Since beta.126 SBEMU can turn it into a coaxial S/PDIF out:
 
