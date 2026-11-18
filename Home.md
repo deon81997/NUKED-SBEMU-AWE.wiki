@@ -25,10 +25,10 @@ On top: a virtual CD drive with CD music, USB pads / keyboards / mice / sticks i
 > <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*"> **This is the AWE32 Edition**, a separate line of the project ([NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE)). Everything on these pages is the
 > same as the main NUKED SB-EMU unless it says AWE.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Newest version: beta.130-awe.7 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
+## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Newest version: beta.130-awe.10 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/new.gif" alt="*">
 
-<a href="https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.7-usb"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a> **[NUKED-SB-EMU-1.0.0-beta.130-awe.7-usb.zip](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.7-usb)** (DOS pack + Windows 98 part). What changed: [[Changelog]].
-`beta.130-awe.7` = main-line **beta.130-w98.8** plus the AWE32 / AWE64 work up to the Windows 98 bank manager.
+<a href="https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.10-usb"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a> **[NUKED-SB-EMU-1.0.0-beta.130-awe.10-usb.zip](https://github.com/deon81997/NUKED-SBEMU-AWE/releases/tag/v1.0.0-beta.130-awe.10-usb)** (DOS pack + Windows 98 part). What changed: [[Changelog]].
+`beta.130-awe.10` = main-line **beta.130-w98.10** plus the AWE32 / AWE64 work up to the **AWE32 options** page in SETTINGS (port, sample RAM, ROM, reverb + chorus, MPU-401); new: the Windows 98 **serial debug link** (`SC55W /DBG:COM1`, Settings > Debug) also shows the EMU8000 ports, which DOS box has the chip and the AWE32 MIDI Synth's banks - and costs nothing even when on (awe.10), so it can stay on.
 
 **Which one??** [NUKED-SBEMU](https://github.com/deon81997/NUKED-SBEMU) = the main line (SC-55 / MT-32 / General MIDI pack) · [NUKED-SBEMU-AWE](https://github.com/deon81997/NUKED-SBEMU-AWE) = the AWE32 / AWE64 line (the same pack plus an emulated EMU8000 at 620h).
 
@@ -68,6 +68,6 @@ Step by step: [[Quick Start]] (DOS) and [[Windows 98]].
 ## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Get it!!
 
 <a href="https://github.com/deon81997/NUKED-SBEMU-AWE/releases"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/btn-download.gif" alt="Download"></a>
-The newest AWE zip is on this repo's [Releases page](https://github.com/deon81997/NUKED-SBEMU-AWE/releases) (`NUKED-SB-EMU-1.0.0-beta.130-awe.7-usb.zip`). The pack's `README.TXT` (section 6c for the AWE32) is the full manual; this wiki is the friendly tour.
+The newest AWE zip is on this repo's [Releases page](https://github.com/deon81997/NUKED-SBEMU-AWE/releases) (`NUKED-SB-EMU-1.0.0-beta.130-awe.10-usb.zip`). The pack's `README.TXT` (section 6c for the AWE32) is the full manual; this wiki is the friendly tour.
 
 <div align="center"><img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/construction.gif" width="220" alt="Under construction"><br><sub>this wiki is ALWAYS under construction... please come back soon!! :-)</sub></div>
