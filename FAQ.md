@@ -27,6 +27,7 @@ Plain DOS for SBEMU: "Restart in MS-DOS mode". `SETUP98.BAT` adds the Windows si
 - a tray program with a settings window (Sound and MIDI, Joystick, Pad keys, AWE32); settings shared with DOS; MIDI output switch (synth / USB) from the tray, Settings or `SC55W /MOUT:SYNTH|USB|USB2|NEXT`
 - **joysticks**: any pad Windows knows plays DOS games in DOS boxes; *Set up...* adds a NUKED SB-EMU Game Port and Joystick for Windows games too
 - **pad keys** per game in DOS boxes, and an unofficial Xbox 360 pad driver for Windows 98 (English install steps)
+- **serial debug link** as in DOS: `SC55W /DBG:COM1[:level]` or Settings > Debug; `SC55W.VXD` writes COM1 itself, so the last lines reach `DBGLOG.PY` even when Windows hangs (lines marked W98); also the EMU8000 ports (`awe=`), which DOS box has the chip and the AWE32 MIDI Synth's bank loads
 - about 0.25% CPU while idle on a Pentium II; `SC55W.EXE` picks its SSE2 build (`SC55WM`) or the Pentium II one (`SC55W2`) itself
 - command line: `C:\SC55\WIN98\SC55W.EXE` (start / status), `/SETTINGS`, `/EXIT`, `/VER`; `FILES\WIN98\SC55W.EXE /INSTALL` = SETUP98, `/UNINSTALL` removes it
 
