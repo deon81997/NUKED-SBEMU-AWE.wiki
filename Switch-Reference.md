@@ -1,15 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU AWE32 Edition">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-scroll.gif" alt="*"> <b><big>~ Switch Reference ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-scroll.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Switch Reference ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Every SBEMU option, one table!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Every SBEMU option, one table</i>
 
 </div>
-
 
 `SC55.BAT` runs `SBEMU.EXE /VMPU /VSCROM:ROMS @SBOPTS.TXT` plus up to four options you type after it (`@file` = more options from that file; SETTINGS writes SBOPTS.TXT). By hand: `C:\HDPMI\HDPMI32I.EXE -r -x`, then `SBEMU.EXE ...` in `C:\SC55`. `SBEMU /?` shows the built-in help. Options marked **live** switch an SBEMU that is already loaded; everything else needs a restart.
 In batch files use `:` instead of `,` inside a value (`SC55 /DBG:COM1:2`).
