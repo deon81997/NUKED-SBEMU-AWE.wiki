@@ -116,4 +116,4 @@ MENU > Files > Make a bug report, or `C:\SC55\BUGREP`. Writes `C:\SC55\BUGREP.TX
 | `SC55RUN.BAT` | the launchers' common part (SC55, SC55JEM, SC55J16, SC55QMM, HYBRID call it); not run by hand |
 | `SC55OLD.BAT` | comparison test only: runs `SBEMU25.EXE`, the old SBEMU beta.25 kept on purpose |
 | `CDCHK.COM` | 13-byte helper the batch files use: is MSCDEX / SHSUCDX loaded? |
-| `DBGLOG.PY` | on a second PC: the serial debug link's log (`DBGLOG.TXT` has the cables) |
+| `DBGLOG.PY` | on a second PC: the serial debug link's log, DOS and Windows 98 lines marked DOS / W98 (`DBGLOG.TXT` has the cables) |
