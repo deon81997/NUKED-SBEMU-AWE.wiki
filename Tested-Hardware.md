@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/title.gif" width="420" alt="NUKED SB-EMU AWE32 Edition">
+<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-laptop.gif" alt="*"> <b><big>~ Tested Hardware ~</big></b>
 
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/icon-laptop.gif" alt="*"> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*"> <b><big>~*~ Tested Hardware ~*~</big></b> <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="24" alt="*">
-
-<i>Every release gets tried on real iron!!</i>
-
-<img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/bar.gif" alt="----">
+<i>Every release gets tried on real iron</i>
 
 </div>
 
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Dell Latitude D810 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="20" alt="*"> the home machine!!
+Emulators catch a lot, but real PCs always find something new. Every release is tested in 86Box and QEMU first, and
+then on the machines below.
+
+## Dell Latitude D810 <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="20" alt="*"> the home machine
 
 | | |
 |---|---|
@@ -19,49 +18,54 @@
 | Video | ATI Mobility Radeon X300 |
 | Chipset / sound | Intel ICH6, AC'97 (`sc_ich`), built-in touchpad, PS/2 keyboard controller |
 | OS | Windows 98 SE + MS-DOS 7.1 |
-| Plays | the SC-55 live; USB via ICH6 UHCI |
+| Plays | the SC-55 live; USB through the ICH6's UHCI |
 
 | Status on the D810 | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-green.gif" width="14" alt="*"> **Confirmed** | the SC-55 plays live in DOS; at 22050 Hz the SC-55 low-pass (`/VSCLPF:1`, default) stops the whistling high notes, and they come back with `/VSCLPF:0` (11/15) |
-| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | Duke 3D stuck right arrow (fixed beta.130, `/KEYTRAP`); USB MIDI hitches with an M-Audio Uno (beta.128 counters, `/DBG`); Windows 98 part beta.130-w98.8 (tray "MIDI to" with the Uno, pad idle, `/VER`); AWE32 in DOS and in Windows 98 DOS boxes, the AWE32 MIDI Synth and bank manager (awe.3-awe.7), the AWE32 options page (awe.8) |
-| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | 48 kHz output is garbled on the D810's AC'97 while 22 kHz is fine |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-green.gif" width="14" alt="*"> **Confirmed** | the SC-55 plays live in DOS. At 22050 Hz the SC-55 low-pass (`/VSCLPF:1`, the default) stops the whistling high notes, and they come back with `/VSCLPF:0` (11/15) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | the Duke 3D stuck right arrow (fixed in beta.130, `/KEYTRAP`); USB MIDI hitches with an M-Audio Uno (beta.128 counters, `/DBG`); the Windows 98 part up to beta.130-w98.10 (the tray's "MIDI to" with the Uno, pads at rest, `/VER`, and the serial debug link left on); the AWE32 in DOS and in Windows 98 DOS boxes, the AWE32 MIDI Synth and its bank manager (awe.3 to awe.7), the AWE32 options page (awe.8), and the AWE32 on the debug link (awe.9 / awe.10) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | 48 kHz output is garbled on the D810's AC'97, while 22 kHz is fine |
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> ASUS P5PE-VM tower (Windows 98 / DOS)
+## ASUS P5PE-VM tower (Windows 98 / DOS)
 
 | | |
 |---|---|
 | Board | ASUS P5PE-VM, Intel 865G / ICH5 |
-| Sound | Creative Sound Blaster Audigy (S/PDIF tests) |
+| Sound | Creative Sound Blaster Audigy (for the S/PDIF tests) |
 | Video | Leadtek WinFast A400 (GeForce 6800) |
 | RAM / drives | 2 GB, 3x DVD-ROM |
-| USB | onboard ICH5 + Belkin F5U219 USB 2.0 card (NEC uPD720101, no option ROM) |
-| Plugged in | wired Xbox 360 pad, Logitech receiver, M-Audio Uno USB MIDI into a real Roland SC-55 |
+| USB | onboard ICH5, plus a Belkin F5U219 USB 2.0 card (NEC uPD720101, no option ROM) |
+| Plugged in | a wired Xbox 360 pad, a Logitech receiver, and an M-Audio Uno USB MIDI cable into a real Roland SC-55 |
 | Network | Marvell Yukon 88E8001 |
 
-Found here: the SATA Enhanced shared-IRQ freeze (beta.120), the Audigy watchdog freeze (beta.119), the Uno freeze (beta.114), wrong notes on the real SC-55 (beta.122).
+This is the machine that found the SATA Enhanced shared-IRQ freeze (beta.120), the Audigy watchdog freeze (beta.119),
+the Uno freeze (beta.114) and the wrong notes on the real SC-55 (beta.122).
 
 | Status on the P5PE-VM | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | the fixes above, two USB 2.0 hosts at once (beta.110), Audigy S/PDIF out (beta.126), MIDI output switch without a loud blast (beta.123 / 129), Windows 98 part beta.130-w98.8, the AWE32 items (awe.3-awe.8) |
-| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | a wired Xbox 360 pad on the NEC card is detected but JOYTEST shows no buttons |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-gold.gif" width="14" alt="*"> **Waiting for a retest** | the fixes above, two USB 2.0 hosts at once (beta.110), the Audigy's S/PDIF out (beta.126), switching MIDI outputs without a loud blast (beta.123 / 129), and the Windows 98 part up to beta.130-w98.10, plus the AWE32 items (awe.3 to awe.10) |
+| <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/ball-red.gif" width="14" alt="*"> **Open** | a wired Xbox 360 pad on the NEC card is detected, but JOYTEST shows no buttons |
 
-The full per-PC checklist ships in the zip as `NUKEDSB\HWTEST.TXT`.
+The full checklist for each PC ships in the zip as `NUKEDSB\HWTEST.TXT`.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> ASRock AM2NF3-VSTA retro PC
+## ASRock AM2NF3-VSTA retro PC
 
-nForce3 board with a **Yamaha YMF744 / YMF754** PCI card. Goal: DOS sound without DDMA. The YMF7x4 driver is in the <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="16" alt="*"> ported list, so this one is work in progress.
+An nForce3 board with a **Yamaha YMF744 / YMF754** PCI card. The goal here is DOS sound without DDMA. The YMF7x4
+driver is on the <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/lab.gif" width="16" alt="*"> "ported, works for some" list, so this one is still a work in progress.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> The dev machine
+## The dev machine
 
-Ryzen 5 5600, 32 GB RAM, Quadro RTX 5000: builds everything and runs the emulated test PCs.
+A Ryzen 5 5600 with 32 GB of RAM and a Quadro RTX 5000. It builds everything and runs the emulated test PCs.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Emulated PCs
+## Emulated PCs
 
-- **86Box**: Celeron 366 ("how slow can it go?"), Pentium II 450 (every speed measurement), Pentium II + Windows 98 SE, ES1371 and Voodoo3 rigs.
-- **QEMU**: AC'97 / ES1371 / HDA PCs with FreeDOS and MS-DOS 7.1, a fake USB Xbox 360 pad, a fake M-Audio Uno with byte-for-byte MIDI capture, a disk controller sharing the sound card's IRQ, every USB controller type (UHCI, OHCI, EHCI, xHCI).
-- A one-command harness boots ready-made images in seconds and reads back PASS / FAIL.
+- **86Box**: a Celeron 366 (for "how slow can it go?"), a Pentium II 450 (every speed measurement), a Pentium II with
+  Windows 98 SE, and ES1371 and Voodoo3 setups.
+- **QEMU**: AC'97, ES1371 and HDA PCs with FreeDOS and MS-DOS 7.1, a fake USB Xbox 360 pad, a fake M-Audio Uno that
+  captures the MIDI byte for byte, a disk controller sharing the sound card's IRQ, and every type of USB controller
+  (UHCI, OHCI, EHCI, xHCI).
+- A one-command harness boots ready-made disk images in seconds and reads back PASS or FAIL.
 
-## <img src="https://raw.githubusercontent.com/deon81997/NUKED-SBEMU/main/docs/90s/star.gif" width="22" alt="*"> Your PC??
+## Your PC?
 
-Tried it on something else? Open an issue with your `BUGREP.TXT` and what worked: it goes in the list!!
+Tried it on something else? Open an issue with your `BUGREP.TXT` and tell me what worked, and it goes on the list.
