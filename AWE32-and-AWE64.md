@@ -151,4 +151,11 @@ same way Creative's drivers do, with each voice's own send levels. The design fo
 in integer code; every type matches 86Box within 40-54 dB, and Duke 3D's music gets the same reverb tail as 86Box's
 AWE64. Turn it off with `/AWEFX:0` (in Windows 98: Settings > AWE32).
 
-**Not done yet:** the top end is still a little brighter than a real card's.
+**Tone like the real cards** (since beta.131-awe.7): checked against recordings of a real AWE32 and AWE64 Gold
+(Karl's Retro Channel, Duke 3D and Descent through their own AWE32 drivers, lined up note for note). The output gets
+the cards' presence (+2.75 dB around 3.6 kHz, where the emulation was 2-3 dB low on every clip), and at the default
+`/K:22050` the top octave is filtered out before the rate is halved, so cymbals no longer turn to grit. The 12 card
+models (CT2760 to CT4330) sound the same within 1 dB, so there is no per-model setting. About 1% more CPU on a
+Pentium II 450 while AWE32 music plays.
+
+**Not done yet:** Duke 3D sounds wider on the real cards (Descent matches; maybe their Duke version).
